@@ -31,5 +31,8 @@
   "previousMedia": "上一个媒体项目",
   "nextMedia": "下一个媒体项目",
   "photoAlbum": "相册",
-  "backToAlbum": "返回相册"
+  "backToAlbum": "返回相册",
+  "replyingTo": "回复 {account}",
+  "postUnavailable": "此帖子不可用。",
+  "quotedPost": "引用的帖子"
 }

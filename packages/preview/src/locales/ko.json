@@ -31,5 +31,8 @@
   "previousMedia": "이전 미디어",
   "nextMedia": "다음 미디어",
   "photoAlbum": "사진 앨범",
-  "backToAlbum": "앨범으로 돌아가기"
+  "backToAlbum": "앨범으로 돌아가기",
+  "replyingTo": "{account} 님에게 보내는 답글",
+  "postUnavailable": "이 게시물을 볼 수 없습니다.",
+  "quotedPost": "인용된 게시물"
 }

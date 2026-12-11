@@ -39,6 +39,7 @@ export const PostPreview = defineComponent({
 export type {
   PostPreviewData,
   PreviewAccount,
+  PreviewEmbeddedPost,
   PreviewMedia,
   PreviewPlatform,
   PreviewPlatformInput,

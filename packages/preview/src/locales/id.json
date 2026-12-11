@@ -31,5 +31,8 @@
   "previousMedia": "Media sebelumnya",
   "nextMedia": "Media berikutnya",
   "photoAlbum": "Album foto",
-  "backToAlbum": "Kembali ke album"
+  "backToAlbum": "Kembali ke album",
+  "replyingTo": "Membalas {account}",
+  "postUnavailable": "Postingan ini tidak tersedia.",
+  "quotedPost": "Postingan yang dikutip"
 }

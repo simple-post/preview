@@ -26,6 +26,31 @@ When inserting `renderPostPreviewHtml()` output yourself, include `previewStyles
 and call `initializePostPreview(container)` to enable gallery controls and video
 frame loading. Direct rendering and Web Components do this automatically.
 
+### Replies, quote posts and published posts
+
+Previews can also show posts that are already live, including other people's.
+`replyTo` takes the conversation a reply belongs to (one post, or an array
+ordered oldest first, ending with the direct parent). `quote` embeds the quoted
+post. Each embedded post has its own `account`, `message`, `media` and
+`publishedAt`; set `unavailable: true` for a deleted or private post. A reply
+parent may carry its own `quote`; quotes inside a quote card are not rendered.
+
+```ts
+renderPostPreview(element, {
+  account: { platform: "x", displayName: "Ada", username: "ada" },
+  message: "Agreed!",
+  publishedAt: "2026-12-11T11:55:00Z",
+  replyTo: { account: { platform: "x", username: "babbage" }, message: "Thoughts?", publishedAt: "2026-12-11T09:00:00Z" },
+  quote: { account: { platform: "x", username: "grace" }, message: "Ask forgiveness", publishedAt: "2026-12-09T12:00:00Z" },
+});
+```
+
+X, Threads and Bluesky draw parents above the reply with a conversation line;
+Facebook and LinkedIn show the direct parent as context; Telegram shows reply and
+quote references inside the first bubble. Other platforms have no replies or
+quote posts and ignore both fields. `publishedAt` replaces draft placeholders
+such as "1m" and "Just now" with the post's real age or timestamp.
+
 ## Localization
 
 Set `locale` on `PostPreviewData` in JavaScript, React, or Vue, or use the

@@ -31,5 +31,8 @@
   "previousMedia": "Önceki medya",
   "nextMedia": "Sonraki medya",
   "photoAlbum": "Fotoğraf albümü",
-  "backToAlbum": "Albüme dön"
+  "backToAlbum": "Albüme dön",
+  "replyingTo": "{account} adlı kullanıcıya yanıt olarak",
+  "postUnavailable": "Bu gönderi kullanılamıyor.",
+  "quotedPost": "Alıntılanan gönderi"
 }

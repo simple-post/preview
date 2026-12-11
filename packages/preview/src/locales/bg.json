@@ -31,5 +31,8 @@
   "previousMedia": "Предишен медиен файл",
   "nextMedia": "Следващ медиен файл",
   "photoAlbum": "Фотоалбум",
-  "backToAlbum": "Обратно към албума"
+  "backToAlbum": "Обратно към албума",
+  "replyingTo": "В отговор на {account}",
+  "postUnavailable": "Тази публикация не е налична.",
+  "quotedPost": "Цитирана публикация"
 }
