@@ -8,6 +8,7 @@ export type { PreviewLocale } from "./i18n";
 export type {
   PostPreviewData,
   PreviewAccount,
+  PreviewEmbeddedPost,
   PreviewMedia,
   PreviewPlatform,
   PreviewPlatformInput,

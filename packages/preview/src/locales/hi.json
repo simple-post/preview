@@ -31,5 +31,8 @@
   "previousMedia": "पिछला मीडिया",
   "nextMedia": "अगला मीडिया",
   "photoAlbum": "फ़ोटो ऐल्बम",
-  "backToAlbum": "ऐल्बम पर लौटें"
+  "backToAlbum": "ऐल्बम पर लौटें",
+  "replyingTo": "{account} को जवाब",
+  "postUnavailable": "यह पोस्ट उपलब्ध नहीं है।",
+  "quotedPost": "उद्धृत पोस्ट"
 }

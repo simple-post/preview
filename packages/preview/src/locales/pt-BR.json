@@ -31,5 +31,8 @@
   "previousMedia": "Mídia anterior",
   "nextMedia": "Próxima mídia",
   "photoAlbum": "Álbum de fotos",
-  "backToAlbum": "Voltar ao álbum"
+  "backToAlbum": "Voltar ao álbum",
+  "replyingTo": "Respondendo a {account}",
+  "postUnavailable": "Esta publicação não está disponível.",
+  "quotedPost": "Publicação citada"
 }

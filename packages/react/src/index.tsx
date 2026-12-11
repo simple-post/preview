@@ -32,6 +32,7 @@ export const PostPreview = forwardRef<SimplePostPreviewElement, PostPreviewProps
 export type {
   PostPreviewData,
   PreviewAccount,
+  PreviewEmbeddedPost,
   PreviewMedia,
   PreviewPlatform,
   PreviewPlatformInput,

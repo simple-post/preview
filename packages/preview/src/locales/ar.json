@@ -31,5 +31,8 @@
   "previousMedia": "الوسيط السابق",
   "nextMedia": "الوسيط التالي",
   "photoAlbum": "ألبوم الصور",
-  "backToAlbum": "العودة إلى الألبوم"
+  "backToAlbum": "العودة إلى الألبوم",
+  "replyingTo": "ردًا على {account}",
+  "postUnavailable": "هذا المنشور غير متاح.",
+  "quotedPost": "منشور مقتبس"
 }

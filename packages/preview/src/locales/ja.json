@@ -31,5 +31,8 @@
   "previousMedia": "前のメディア",
   "nextMedia": "次のメディア",
   "photoAlbum": "写真アルバム",
-  "backToAlbum": "アルバムに戻る"
+  "backToAlbum": "アルバムに戻る",
+  "replyingTo": "{account} さんに返信",
+  "postUnavailable": "このポストは表示できません。",
+  "quotedPost": "引用されたポスト"
 }

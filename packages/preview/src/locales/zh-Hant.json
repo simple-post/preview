@@ -31,5 +31,8 @@
   "previousMedia": "上一個媒體項目",
   "nextMedia": "下一個媒體項目",
   "photoAlbum": "相簿",
-  "backToAlbum": "返回相簿"
+  "backToAlbum": "返回相簿",
+  "replyingTo": "回覆 {account}",
+  "postUnavailable": "此貼文無法使用。",
+  "quotedPost": "引用的貼文"
 }

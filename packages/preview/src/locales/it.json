@@ -31,5 +31,8 @@
   "previousMedia": "Contenuto precedente",
   "nextMedia": "Contenuto successivo",
   "photoAlbum": "Album fotografico",
-  "backToAlbum": "Torna all’album"
+  "backToAlbum": "Torna all’album",
+  "replyingTo": "In risposta a {account}",
+  "postUnavailable": "Questo post non è disponibile.",
+  "quotedPost": "Post citato"
 }
